@@ -7,6 +7,7 @@ _template: page
 ---
 # 2﻿026
 
+* [2﻿7-11-2026 Telegraaf: verwarmende gadgets](https://www.heindaanen.nl/images/Telegraaf2026.jpg)
 * [1﻿2-11-2026 Quest: Ben je voor altijd een koukleum of kun je het weer afleren?](https://share.google/dk5xPaXZ7ArJWihxY)
 * [1﻿1-11-2026 Quest: Blijven je handen koud nadat je handschoenen aantrekt?](https://share.google/shJ1OXlEuxD5iaz5A)
 * [1﻿2-10-2026 Trouw: Klimaatverandering zorgt voor meer nierschade](https://heindaanen.nl/images/Trouw261012.pdf)
