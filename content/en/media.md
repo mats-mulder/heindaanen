@@ -7,6 +7,7 @@ _template: page
 ---
 # 2﻿026
 
+* [1﻿4-12-2026 Nederlands dagblad: kleding in de kou](https://www.heindaanen.nl/images/ND2006.pdf)
 * [1﻿-12-2026 Thermofysioloog; 120 beroepen die je ouders niet zagen aankomen](https://www.heindaanen.nl/images/Beroepen.jpg)
 * [2﻿7-11-2026 Telegraaf: verwarmende gadgets](https://www.heindaanen.nl/images/Telegraaf2026.jpg)
 * [1﻿2-11-2026 Quest: Ben je voor altijd een koukleum of kun je het weer afleren?](https://share.google/dk5xPaXZ7ArJWihxY)
